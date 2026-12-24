@@ -4,9 +4,9 @@
 
 # Use your Android phone as a microphone for your PC
 
-evimic turns your phone into a wireless microphone for Windows, over Wi-Fi or a USB cable. Speak into the phone, and your classes, calls, recordings and games hear you on the PC.
+evimic is a free app that turns an Android phone into a wireless microphone for a Windows 10 or 11 PC, over Wi-Fi or a USB cable. Speak into the phone, and your online classes, calls, recordings, games and voice typing hear you on the PC.
 
-Free. No account, no ads, no time limit. Install it on both the PC and the phone.
+No account, no ads, no time limit. Install it on both the PC and the phone.
 
 ## How to connect your phone as a mic
 
@@ -43,7 +43,27 @@ From your phone to your PC, encrypted, and nowhere else. We have no server that 
 
 The mic opens when you tap Start and closes when you tap Stop. If the connection drops, evimic keeps trying for up to 10 minutes. The [privacy policy](legal/privacy.txt) has the details.
 
+## At a glance
+
+| evimic | Android phone as a microphone for a Windows PC |
+|---|---|
+| **Price** | Free, with nothing locked and no ads |
+| **Phone** | Android 8 or newer |
+| **PC** | Windows 10 or 11, 64-bit |
+| **Connection** | The same Wi-Fi, or a USB cable with USB tethering |
+| **Works with** | Any Windows program that lets you choose a microphone |
+| **Also needed** | VB-CABLE, a free virtual audio driver, installed once |
+| **Privacy** | Encrypted from phone to PC. No account, no cloud, no recordings |
+| **Not available for** | iPhone, Mac or Linux |
+
 ## Questions
+
+<details>
+<summary><b>My PC has no microphone. Can I just use my phone?</b></summary>
+<br>
+
+Yes, that is what evimic is for. Your phone's microphone is made for voice and can sit close to you, which matters more than most people expect. A good studio microphone will still sound better. For a class, a call or a quick recording, try the one you already own before you buy one.
+</details>
 
 <details>
 <summary><b>Why does Windows warn me when I open the installer?</b></summary>
@@ -76,7 +96,7 @@ They are probably on different networks. Guest Wi-Fi and many college or office 
 <summary><b>How much delay should I expect?</b></summary>
 <br>
 
-We will not promise a number, because your Wi-Fi decides most of it. evimic measures the delay on your own connection and shows it live. For the shortest delay, use Lowest with a USB cable or the 5 GHz band.
+It depends on your Wi-Fi, so evimic measures it on your own connection and shows it live. One real example: after two hours on our home Wi-Fi in Smoothest mode, the slowest of the three, the phone showed 104 ms, about a tenth of a second. Yours can be lower or higher. For the shortest delay, use Lowest with a USB cable or the 5 GHz band.
 </details>
 
 <details>
@@ -94,10 +114,10 @@ The microphone, for your voice. The camera, only to scan the pairing code; you c
 </details>
 
 <details>
-<summary><b>Does it work with iPhone, Mac or Linux?</b></summary>
+<summary><b>When is evimic the wrong choice?</b></summary>
 <br>
 
-No. evimic is made for Android phones and Windows PCs.
+If you use an iPhone, a Mac or Linux, because evimic is made only for Android and Windows. If you may not install a driver on the PC, for example at work or in a computer lab. If you want open-source software. And if you are recording music, a real microphone is the better tool.
 </details>
 
 <details>
