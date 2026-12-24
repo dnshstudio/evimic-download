@@ -1,0 +1,34 @@
+evimic — Copyright and Licences
+Version 2.0 · Effective 19 December 2026
+
+© 2026 DNSH Studio. All rights reserved.
+evimic, the evimic logo, the "e" cable mark, the tagline "The mic you already carry", and the apps' designs, texts and sounds are the property of DNSH Studio and protected by copyright and other laws. No part of evimic may be copied, changed, redistributed or reverse engineered except as the evimic Terms of Use or the licences below allow.
+
+evimic is built with the following open-source software. We thank their authors.
+
+Windows app (evimic for Windows)
+- .NET and Windows Desktop runtime, (c) .NET Foundation and Contributors. MIT licence. The licence and third-party notices are in the "runtime" folder.
+- NAudio, (c) Mark Heath and contributors. MIT licence.
+- QRCoder, (c) Raffael Herrmann and contributors. MIT licence.
+
+Android app (evimic for Android)
+- Kotlin standard library, (c) JetBrains s.r.o. Apache License 2.0.
+- Android Jetpack (AndroidX, Jetpack Compose, Material 3), (c) The Android Open Source Project. Apache License 2.0.
+- ZXing ("Zebra Crossing") core, (c) ZXing authors. Apache License 2.0.
+- Figtree typeface, (c) The Figtree Project Authors. SIL Open Font License 1.1.
+
+The connect sound of the Windows app is made by evimic itself from pure tones. It contains no third-party recording.
+
+Not part of evimic
+- VB-CABLE Virtual Audio Device, (c) VB-Audio Software (Vincent Burel). Donationware, installed by the user from vb-audio.com under its own licence. evimic does not include or distribute it, and VB-Audio Software does not endorse evimic.
+
+MIT licence
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Apache License 2.0
+Licensed under the Apache License, Version 2.0. You may obtain a copy of the License at https://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+SIL Open Font License 1.1
+Copyright (c) The Figtree Project Authors. This Font Software is licensed under the SIL Open Font License, Version 1.1. The full text of the licence is available at https://openfontlicense.org. The font may be used, studied, modified and redistributed freely, including bundled with software, but may not be sold by itself, and modified versions may not use its reserved name.

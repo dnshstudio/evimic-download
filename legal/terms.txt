@@ -1,0 +1,108 @@
+evimic — Terms of Use
+Version 2.0 · Effective 19 December 2026
+© 2026 DNSH Studio. All rights reserved.
+
+PLEASE READ THESE TERMS CAREFULLY. THEY LIMIT OUR LIABILITY, CONTAIN AN ARBITRATION CLAUSE AND SET OUT YOUR RESPONSIBILITIES. BY TAPPING OR CLICKING "AGREE AND CONTINUE", OR BY INSTALLING, OPENING OR USING evimic, YOU CONFIRM THAT YOU HAVE READ, UNDERSTOOD AND ACCEPTED THESE TERMS. IF YOU DO NOT ACCEPT THEM, DO NOT INSTALL OR USE evimic.
+
+1. PARTIES AND ACCEPTANCE
+1.1 These Terms of Use (the "Terms") are a legally binding agreement between you ("you", "your", "User") and DNSH Studio, the developer, owner and publisher of evimic, together with its members, successors and permitted assigns ("DNSH Studio", "we", "us", "our").
+1.2 These Terms are an electronic record within the meaning of the Information Technology Act, 2000 and the rules made under it, and do not require a physical or digital signature. Your acceptance in the app is your consent to them.
+1.3 You confirm that you are at least 18 years old and competent to contract under the Indian Contract Act, 1872, or, if you are younger, that your parent or lawful guardian has read and accepted these Terms on your behalf and supervises your use. A parent or guardian who accepts these Terms is responsible for the minor's use of evimic.
+1.4 If you use evimic on behalf of an organisation, you confirm that you are authorised to accept these Terms for it, and "you" includes that organisation.
+
+2. DEFINITIONS
+2.1 "evimic" or the "Software" means the evimic application for Android, the evimic application for Windows, all updates, upgrades, patches and versions of them, their documentation, user interface, designs, texts, sounds, names, logos and any other material we make available with them.
+2.2 "Your Devices" means the phone, computer and other equipment, networks and accounts you use with evimic, whether or not owned by you.
+2.3 "Third-Party Components" means any software, driver, operating system, hardware, network or service that is not made by DNSH Studio, including VB-CABLE by VB-Audio Software, Android, Windows and your Wi-Fi or USB connection.
+2.4 "Applicable Law" means every law, regulation, rule, order and binding guideline that applies to you or to your use of evimic, wherever you are.
+
+3. LICENCE
+3.1 Subject to your continuing compliance with these Terms, DNSH Studio grants you a limited, personal, worldwide, royalty-free, non-exclusive, non-transferable, non-sublicensable and revocable licence to install and use evimic on Your Devices, for lawful private or professional purposes.
+3.2 evimic is licensed, not sold. DNSH Studio and its licensors retain all right, title and interest in and to evimic, including all copyrights, trademarks, designs, trade secrets, know-how and other intellectual property rights, registered or not, anywhere in the world. Every right not expressly granted to you in these Terms is reserved.
+3.3 Open-source components included in evimic are licensed to you under their own licences, listed under Licences in the app. Nothing in these Terms limits a right those licences give you.
+
+4. RESTRICTIONS
+You must not, and must not permit, encourage or assist any other person to:
+(a) sell, rent, lease, lend, sublicense, assign, distribute, publish, host or otherwise make evimic available to any third party, or offer it as or within any paid or commercial service;
+(b) copy, modify, adapt, translate, merge or create derivative works of evimic or any part of it;
+(c) decompile, disassemble, decrypt, reverse engineer, or otherwise attempt to derive the source code, algorithms, protocols, file formats or internal structure of evimic, whether by hand or with any automated tool, artificial intelligence or model, except only to the extent that Applicable Law expressly permits it notwithstanding this restriction, and then only after giving us written notice;
+(d) analyse, extract, scrape or use evimic, its code, protocols, designs or texts to build, train, test, benchmark or improve any other product, service or artificial-intelligence model;
+(e) remove, obscure or alter any copyright, trademark, licence or other notice in or on evimic;
+(f) distribute evimic, or any altered, repackaged or "modded" copy, from any source not authorised by DNSH Studio, or use the evimic name, logo or "e" cable mark, or any confusingly similar name or mark;
+(g) bypass, disable, weaken or interfere with pairing, encryption, certificate pinning, access control or any other security or protective feature of evimic;
+(h) use evimic to access, monitor, record, intercept or transmit any person's voice, conversation or sound without every consent and notice required by Applicable Law, or in any way that is unlawful, fraudulent, defamatory, obscene, harassing, threatening, invasive of privacy, infringing or harmful;
+(i) use evimic to gain access to any device, network, account or system that you are not authorised to use, or to interfere with any network or service;
+(j) use evimic in breach of any export control, sanctions or similar law.
+Any use in breach of this Section 4 is outside the licence, ends your licence automatically and may infringe our rights.
+
+5. YOUR RESPONSIBILITIES
+5.1 evimic is a tool that carries sound from your phone to your computer at your instruction. You alone decide when the microphone is on, what it picks up, which applications receive the sound, and who hears or records it. You are solely responsible for that use and for complying with all Applicable Law on recording, privacy, data protection, telecommunications, examinations, workplaces and consent.
+5.2 You are responsible for Your Devices and their security, including locking them, keeping pairing codes private and removing pairings you no longer need. Anyone who can use your unlocked device may be able to use evimic on it.
+5.3 You are responsible for obtaining, installing, configuring and lawfully using any Third-Party Component, including VB-CABLE, under that component's own terms.
+5.4 You must check your settings and the sound other applications receive before relying on evimic for any call, recording, broadcast, class, examination or other important use.
+
+6. NOT FOR CRITICAL OR EMERGENCY USE
+evimic is a general consumer utility. It is not designed, tested or intended for, and must not be relied on for, emergency calls or services, medical, health, safety, life-support, legal-evidence, security-monitoring, surveillance, aviation, vehicle, industrial-control or any other use in which a delay, break, loss or interruption of sound could lead to death, personal injury, property or environmental damage, or legal or financial loss. You assume all risk of any such use.
+
+7. THIRD-PARTY COMPONENTS
+evimic works together with Third-Party Components that DNSH Studio does not make, control, supply or support. VB-CABLE is not part of evimic and is not distributed by us. DNSH Studio gives no warranty and accepts no liability for any Third-Party Component, its availability, licence, security or behaviour, or for any change to it that affects evimic. References to any third party or its products do not mean endorsement, sponsorship or affiliation.
+
+8. OFFICIAL COPIES, UPDATES AND AVAILABILITY
+8.1 Obtain evimic only from the official DNSH Studio website or another source that DNSH Studio names there. Copies from any other source may be altered, unsafe or infringing, are not authorised and are not covered by these Terms.
+8.2 DNSH Studio may at any time and at its sole discretion release updates; change, add, suspend or remove any feature; set system requirements; or stop offering, supporting or developing evimic, in whole or in part, with or without notice. We have no obligation to provide updates, maintenance, support or any particular feature, and no liability for doing or not doing so.
+8.3 Some versions may stop working with others. You may need to install an update to keep using evimic.
+
+9. PRICE
+evimic is currently provided free of charge, without advertising. DNSH Studio may introduce optional paid features or services in future. Any such offer will be clearly identified and will be subject to separate terms that you must accept before you are charged anything.
+
+10. PRIVACY
+The evimic Privacy Policy explains how evimic handles information. It forms part of these Terms. By using evimic you acknowledge it.
+
+11. INTELLECTUAL PROPERTY AND FEEDBACK
+11.1 "evimic", the evimic logo, the "e" cable mark, the tagline "The mic you already carry", the evimic sounds, screens and designs are the property of DNSH Studio. These Terms grant you no right to use any of them, except as displayed by evimic itself.
+11.2 If you send DNSH Studio any idea, suggestion, report or other feedback, you grant DNSH Studio a perpetual, irrevocable, worldwide, royalty-free, transferable and sublicensable right to use, copy, modify and exploit it for any purpose, without any obligation, credit or payment to you, and you waive any moral rights in it to the extent permitted by law.
+
+12. DISCLAIMER OF WARRANTIES
+12.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, evimic IS PROVIDED "AS IS", "AS AVAILABLE" AND "WITH ALL FAULTS", WITHOUT ANY WARRANTY, CONDITION, REPRESENTATION OR GUARANTEE OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY OR OTHERWISE.
+12.2 DNSH STUDIO EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES AND CONDITIONS, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, QUIET ENJOYMENT AND THOSE ARISING FROM A COURSE OF DEALING OR USAGE OF TRADE.
+12.3 WITHOUT LIMITING THE ABOVE, DNSH STUDIO DOES NOT WARRANT THAT evimic WILL MEET YOUR REQUIREMENTS; WORK WITH ANY DEVICE, NETWORK, DRIVER OR APPLICATION; BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE; DELIVER SOUND OF ANY PARTICULAR QUALITY, DELAY OR RELIABILITY; OR THAT DEFECTS WILL BE CORRECTED. NO INFORMATION OR ADVICE, WHETHER ORAL OR WRITTEN, CREATES ANY WARRANTY NOT EXPRESSLY STATED IN THESE TERMS.
+12.4 YOU USE evimic AT YOUR OWN DISCRETION AND RISK, AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICES, LOSS OF DATA OR OTHER HARM THAT RESULTS FROM IT.
+
+13. LIMITATION OF LIABILITY
+13.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL DNSH STUDIO, ITS MEMBERS, CONTRIBUTORS, LICENSORS OR SUPPLIERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, BUSINESS, OPPORTUNITY, GOODWILL, REPUTATION, DATA, MARKS OR RESULTS, ANY MISSED OR FAILED CALL, CLASS, EXAMINATION, MEETING, RECORDING OR BROADCAST, OR ANY COST OF SUBSTITUTE GOODS OR SERVICES, ARISING OUT OF OR IN CONNECTION WITH evimic OR THESE TERMS, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+13.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE TOTAL AGGREGATE LIABILITY OF DNSH STUDIO FOR ALL CLAIMS ARISING OUT OF OR IN CONNECTION WITH evimic OR THESE TERMS SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID TO DNSH STUDIO FOR evimic IN THE TWELVE MONTHS BEFORE THE EVENT GIVING RISE TO THE CLAIM AND (B) INDIAN RUPEES ONE THOUSAND (INR 1,000).
+13.3 These limitations apply even if a remedy fails of its essential purpose, and they are an essential basis of the bargain: DNSH Studio provides evimic free of charge in reliance on them.
+13.4 Nothing in these Terms excludes or limits any liability that cannot be excluded or limited under Applicable Law, including liability for fraud or for death or personal injury caused by gross negligence, or any right you have as a consumer that cannot be waived by contract.
+
+14. INDEMNITY
+You agree to defend, indemnify and hold harmless DNSH Studio, its members, contributors and licensors from and against any claim, demand, action, proceeding, loss, liability, damage, penalty, fine, cost and expense (including reasonable legal fees) brought by any third party or authority, arising out of or relating to: (a) your use or misuse of evimic; (b) your breach of these Terms or of Applicable Law; (c) any sound, voice or content you capture, transmit, record or publish with evimic; or (d) your violation of any right of another person, including privacy, publicity or intellectual property rights. DNSH Studio may assume the exclusive defence and control of any matter subject to indemnity, and you will cooperate with it.
+
+15. TERM, SUSPENSION AND TERMINATION
+15.1 These Terms apply from the moment you first accept them or use evimic, whichever is earlier, until terminated.
+15.2 Your licence ends automatically, without notice, if you breach these Terms. DNSH Studio may also terminate or suspend your licence at any time for any lawful reason.
+15.3 You may end these Terms at any time by uninstalling evimic from all of Your Devices.
+15.4 On termination you must stop using evimic and delete all copies. Sections 2, 4, 5, 6, 7, 11 to 14 and 16 to 19, and any other provision that by its nature should survive, survive termination.
+
+16. CHANGES TO THESE TERMS
+DNSH Studio may change these Terms at any time. The current version is always shown in the app under About and on the official DNSH Studio website, with its effective date. If a change is material, evimic will ask you to accept the new version before you continue. If you continue to use evimic after a change takes effect, you accept the changed Terms. If you do not accept them, you must stop using evimic and uninstall it.
+
+17. GOVERNING LAW AND DISPUTES
+17.1 These Terms, and any dispute or claim arising out of or in connection with them or evimic, including non-contractual disputes, are governed by the laws of the Republic of India, without regard to its conflict-of-laws rules.
+17.2 Before starting any proceeding, you agree first to contact DNSH Studio in writing and to try in good faith to resolve the dispute informally for at least thirty (30) days.
+17.3 Any dispute not so resolved shall be finally settled by arbitration under the Arbitration and Conciliation Act, 1996, by a sole arbitrator appointed by agreement of the parties or, failing agreement, in accordance with that Act. The seat and venue of arbitration shall be in the State of Maharashtra, India. The language shall be English. The award shall be final and binding. Arbitration may be conducted online to the extent the Act permits.
+17.4 To the extent permitted by Applicable Law, every dispute shall be resolved on an individual basis only. You waive any right to bring or take part in a class, collective or representative action against DNSH Studio.
+17.5 Subject to Section 17.3, the competent courts in the State of Maharashtra, India shall have exclusive jurisdiction, including for interim or injunctive relief. DNSH Studio may nevertheless seek urgent injunctive relief in any competent court to protect its intellectual property or the security of evimic.
+17.6 To the extent permitted by Applicable Law, any claim against DNSH Studio must be brought within one (1) year after the cause of action arises, failing which it is permanently barred.
+
+18. GENERAL
+18.1 Entire agreement. These Terms, the Privacy Policy and the licences shown in the app are the entire agreement between you and DNSH Studio about evimic and replace all earlier understandings.
+18.2 Severability. If any provision is held invalid or unenforceable, it shall be enforced to the maximum extent permissible and the rest of these Terms remain in full force.
+18.3 No waiver. A failure or delay by DNSH Studio to enforce any right is not a waiver of it.
+18.4 Assignment. You may not assign or transfer these Terms or any right under them. DNSH Studio may assign or transfer them, in whole or in part, without your consent, including to a successor or affiliate.
+18.5 Force majeure. DNSH Studio is not liable for any failure or delay caused by events beyond its reasonable control, including acts of God, outages of networks, power or third-party services, changes in operating systems or drivers, epidemics, war, government action or attacks.
+18.6 Relationship. Nothing in these Terms creates any partnership, agency, employment, fiduciary or joint-venture relationship.
+18.7 Language and headings. These Terms are written in English. Any translation is for convenience only; the English version prevails. Headings are for convenience only and do not affect interpretation. "Including" means "including without limitation".
+18.8 Notices. DNSH Studio may give you notice in the app or on the official DNSH Studio website. You may give notice to DNSH Studio at contact@dnshstudio.com.
+
+19. CONTACT
+DNSH Studio. For any question about these Terms, use contact@dnshstudio.com.

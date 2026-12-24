@@ -1,0 +1,53 @@
+evimic — Privacy Policy
+Version 2.0 · Effective 19 December 2026
+© 2026 DNSH Studio. All rights reserved.
+
+IN SHORT
+evimic has no account, no cloud, no advertising and no analytics. Your voice travels only from your phone to your own computer, encrypted, while you have started it, and it is never stored or sent to DNSH Studio. DNSH Studio does not collect, receive, sell or share any personal data about you through evimic. The details follow.
+
+1. WHO WE ARE AND WHAT THIS POLICY COVERS
+1.1 evimic is developed and published by DNSH Studio ("DNSH Studio", "we", "us", "our"). This Privacy Policy explains what information the evimic apps for Android and Windows handle, where it stays, and your rights. It forms part of the evimic Terms of Use.
+1.2 This Policy is published in accordance with the Information Technology Act, 2000, the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and the Digital Personal Data Protection Act, 2023 (the "DPDP Act") and the rules made under it, to the extent they apply.
+1.3 This Policy does not cover the official DNSH Studio website or any third-party product or service, such as VB-CABLE, Android, Windows, your network or the applications that receive your sound. Each has its own terms and privacy policy.
+
+2. WHAT evimic HANDLES, AND WHERE IT STAYS
+All of the following is processed only on Your Devices and on the local connection between them. None of it is sent to DNSH Studio or to any server.
+(a) Sound from the microphone. Captured only after you start a session on your phone, and only until you stop it, the session ends or the connection is given up. It is processed in real time, encrypted on the phone and played on your computer into the virtual microphone. It is never written to storage and never kept after it is played. When you mute, no sound leaves the phone.
+(b) Camera picture. Used only while the pairing scanner is open, to read the pairing QR code. Pictures are analysed in memory and never stored or sent anywhere.
+(c) Pairing information. The names of your paired phones and computers, their network addresses, a certificate fingerprint and a pairing token, stored on each device so that they recognise each other. Tokens are stored on the computer only in hashed form.
+(d) Nearby announcement. Once you have accepted the Terms, while the evimic app is open on your phone's screen and no session is running, the phone sends a short announcement with the phone's name on your local network, so that your computer can show it as nearby. The computer announces its name in the same way while it waits for a phone. These announcements contain no key, token or other secret and do not leave your local network. Other devices on the same network, including on shared or public Wi-Fi, may see the phone's name.
+
+(e) Echo reduction. Only if you switch on "Reduce echo from the speakers" on the computer, evimic listens to the sound your computer is playing, in memory only, to remove it from your voice. This may include sound from other programs. It is never stored or sent anywhere and stops when you switch the option off or end the session.
+(e) Session records. Start and end times, duration, connection type, measured delay, number of breaks and repairs, and how a session ended. They contain no sound. They stay on your devices, and you can view, export or delete them.
+(f) Settings and your choices, such as delay, sound and display options and the version of these documents you accepted, stored on each device.
+
+3. WHAT WE DO NOT DO
+DNSH Studio does not: operate any server for evimic; create user accounts; collect your name, email, phone number, contacts, location, device identifiers or usage data; use analytics, tracking, profiling, cookies or advertising identifiers; record or store your voice; sell, rent or share personal data; or use your data to train any artificial-intelligence model.
+
+4. PERMISSIONS
+evimic asks only for what it needs: the microphone, to capture your voice during a session; the camera, only for the QR scanner; notifications and a foreground service, so that Android shows that the microphone is on and lets you mute or stop it; and network access, to reach your own computer on your local network or USB connection. You can withdraw any permission at any time in your device settings; some features will then stop working.
+
+5. LEGAL BASIS AND CONSENT
+5.1 Because the information described in Section 2 is processed on Your Devices at your own instruction and is not received by DNSH Studio, DNSH Studio does not act as a data fiduciary for it. You control it entirely.
+5.2 To the extent that any processing by evimic is subject to the DPDP Act, it is based on your consent, given when you accept this Policy and start a session, and on legitimate uses permitted by law. You may withdraw consent at any time by stopping use, removing pairings, deleting the app's data or uninstalling evimic.
+
+6. SECURITY
+evimic protects the connection between your devices with TLS (version 1.2 or 1.3) and a certificate of the computer that the phone remembers ("pins") during pairing, a one-time pairing code that expires, a separate token for each phone, and AES-256-GCM encryption for sound packets. It refuses devices that are not paired and does not require port forwarding or exposure to the internet. No method of transmission or storage is completely secure, and DNSH Studio cannot guarantee absolute security. You are responsible for the security of Your Devices and your network.
+
+7. RETENTION AND DELETION
+Information stays on your devices only as long as you keep it. You can remove a paired device in the app, delete session records, clear the app's data in your device settings, or uninstall evimic, which removes the pairings, settings and session records it stored. Files you exported yourself stay where you saved them. Sound is never retained.
+
+8. YOUR RIGHTS
+Subject to Applicable Law, you have the right to information about the processing of your personal data, to correction, completion, updating and erasure, to withdraw consent, to nominate another person to exercise your rights in the event of death or incapacity, and to have your grievances redressed. Because DNSH Studio holds no personal data about you through evimic, you can exercise these rights directly with the controls in the app and on your devices. You may also write to our Grievance Officer.
+
+9. CHILDREN
+evimic is not directed at children. A person under 18 may use it only with the verifiable consent and under the supervision of a parent or lawful guardian, who accepts these documents on their behalf. DNSH Studio does not knowingly process the personal data of children and does not track, profile or target advertising at anyone.
+
+10. TRANSFERS ABROAD
+DNSH Studio does not transfer your information to any country, because it does not receive it.
+
+11. CHANGES
+DNSH Studio may update this Policy. The current version and its effective date are always shown in the app under About and on the official DNSH Studio website. If a change is material, evimic will ask you to accept the new version before you continue.
+
+12. GRIEVANCE OFFICER AND CONTACT
+If you have any question, request or complaint about privacy, contact the Grievance Officer of DNSH Studio at contact@dnshstudio.com. We will acknowledge your complaint and aim to resolve it within the time required by law. If you are not satisfied, you may approach the Data Protection Board of India once it is available to you under the DPDP Act.
