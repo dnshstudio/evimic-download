@@ -1,29 +1,27 @@
-<p align="center"><img align="top" src="assets/hero.svg" width="100%" alt="evimic, the mic you already carry. A cable runs from an Android phone into a Windows PC."><a href="https://github.com/dnshstudio/evimic-download/releases/latest/download/evimic-setup.exe"><img align="top" src="assets/button-windows.png" width="50%" alt="Download evimic for Windows 10 and 11"></a><a href="https://github.com/dnshstudio/evimic-download/releases/latest/download/evimic.apk"><img align="top" src="assets/button-android.png" width="50%" alt="Download evimic for Android 8 and newer"></a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.jpg"><img src="assets/hero.webp" width="100%" alt="An Android phone hanging in a studio microphone mount, with the evimic logo glowing on its screen. The mic you already carry."></picture></p>
+
+<p align="center"><a href="https://github.com/dnshstudio/evimic-download/releases/latest/download/evimic-setup.exe"><img src="assets/button-windows.png" width="300" alt="Download evimic for Windows 10 and 11"></a> <a href="https://github.com/dnshstudio/evimic-download/releases/latest/download/evimic.apk"><img src="assets/button-android.png" width="300" alt="Download evimic for Android 8 and newer"></a></p>
 
 # Use your Android phone as a microphone for your PC
 
-evimic turns the phone in your pocket into a wireless microphone for Windows, over Wi-Fi or a USB cable. Speak into the phone, and your classes, calls, recordings, games and voice typing hear you on the PC.
+evimic turns your phone into a wireless microphone for Windows, over Wi-Fi or a USB cable. Speak into the phone, and your classes, calls, recordings and games hear you on the PC.
 
-It is free. No account, no ads, no time limit. You need both downloads: one for the PC, one for the phone.
+Free. No account, no ads, no time limit. Install it on both the PC and the phone.
 
 ## How to connect your phone as a mic
 
-1. **Install evimic on the PC**, then let it guide you to the free [VB-CABLE](https://vb-audio.com/Cable/) driver. That driver is what makes your phone show up as a microphone in Windows. It needs administrator rights and one restart.
-2. **Install evimic on the phone** and open it on the same Wi-Fi as the PC.
-3. **Scan the code** that the PC shows. The two remember each other after that.
-4. **Tap Start**, and choose **CABLE Output** as the microphone in the app you want to talk in.
+1. **On the PC,** install evimic. It guides you to [VB-CABLE](https://vb-audio.com/Cable/), the free driver that makes your phone appear as a microphone in Windows. It needs administrator rights and one restart.
+2. **On the phone,** install evimic and join the same Wi-Fi as the PC.
+3. **Scan the code** on the PC. You do this once.
+4. **Tap Start,** then choose **CABLE Output** as the microphone in the app you talk in.
 
-<img src="assets/pair.png" width="100%" alt="Pairing an Android phone with a Windows PC by scanning a QR code once. The code shown is only an example.">
+**No Wi-Fi?** Plug the phone into the PC and turn on **USB tethering** in Android's settings. Your phone is now a USB microphone, and this is the steadiest way to connect.
 
-## Phone as a USB microphone, without Wi-Fi
+## On your PC
 
-Plug the phone into the PC, turn on **USB tethering** in Android's settings, and tap Start. The sound now travels through the cable. Use this when the Wi-Fi is crowded, or when there is none.
+<img src="assets/app-windows.jpg" width="100%" alt="evimic on Windows: the phone is live, with the sound wave, delay, breaks and delay modes on screen">
 
-## When your voice breaks up
-
-<img src="assets/delay.png" width="100%" alt="Three cables with more and more slack: Lowest, Balanced and Smoothest delay modes">
-
-Wi-Fi does not deliver sound evenly. evimic can hold your voice back for a moment so that a late piece still arrives in time. You decide how much:
+See that you are heard, how long your voice takes, and every break in the sound. If the Wi-Fi is rough, change the delay while you talk:
 
 | Mode | Choose it when |
 |---|---|
@@ -31,23 +29,21 @@ Wi-Fi does not deliver sound evenly. evimic can hold your voice back for a momen
 | **Balanced** | You are in a class or a call |
 | **Smoothest** | Your voice keeps breaking, and a little more delay is fine |
 
-You can switch while you talk. The PC shows the real delay and counts every break, so you can see what helped.
+Push to talk, a mute shortcut and echo reduction for speakers are in the settings.
+
+## On your phone
+
+<img src="assets/app-android.jpg" width="100%" alt="The evimic resting screen on an Android phone, with session time, delay, and large Mute and Stop buttons">
+
+The screen can rest, nearly black, while you talk. Mute and Stop stay large enough to hit without looking. An equalizer shapes your voice, and a timer can stop the mic if you forget.
 
 ## Where your voice goes
 
-<img src="assets/privacy.png" width="100%" alt="Nobody in the middle: one cable from the phone straight to the PC">
-
 From your phone to your PC, encrypted, and nowhere else. We have no server that could receive it, and evimic saves no recordings. A phone can connect only after you have paired it.
 
-The mic opens when you tap Start and closes when you tap Stop. If the connection drops, evimic keeps trying for up to 10 minutes, so tap Stop when you are done. The [privacy policy](legal/privacy.txt) has the details.
+The mic opens when you tap Start and closes when you tap Stop. If the connection drops, evimic keeps trying for up to 10 minutes. The [privacy policy](legal/privacy.txt) has the details.
 
-## Made for long sessions
-
-<img src="assets/resting.png" width="100%" alt="The evimic resting screen on an Android phone: session time, delay, and large Mute and Stop buttons">
-
-The phone can rest on a nearly black screen while you talk, with two buttons you can hit without looking. You also get push to talk, a mute shortcut on the PC, an equalizer, echo reduction for speakers, and a timer that stops the mic if you forget.
-
-## Good questions
+## Questions
 
 <details>
 <summary><b>Why does Windows warn me when I open the installer?</b></summary>
@@ -119,4 +115,4 @@ Something broken or unclear? [Tell us what happened](https://github.com/dnshstud
 
 **evimic 3.2** by DNSH Studio · [All releases](https://github.com/dnshstudio/evimic-download/releases) · [Terms](legal/terms.txt) · [Privacy](legal/privacy.txt) · [Licences](legal/licences.txt) · [Security](SECURITY.md)
 
-Copyright © 2026 DNSH Studio. All rights reserved. VB-CABLE is made by VB-Audio Software, which does not endorse evimic. The PC pictures use a simulated phone.
+Copyright © 2026 DNSH Studio. All rights reserved. VB-CABLE is made by VB-Audio Software, which does not endorse evimic. The PC picture uses a simulated phone, and the studio mount is an illustration, not something you need.
